@@ -6,7 +6,7 @@
 
 namespace OpenReceive\Magento\Vendor\Composer\Autoload;
 
-class ComposerStaticInit48723317673c7244eb76da8e3fa050a6
+class ComposerStaticInit566b8b46cc180b031a9d0fe8e052b303
 {
     public static $files = array (
         '03cbb9aa270a7da6706a9867a219fc6f' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -836,9 +836,9 @@ class ComposerStaticInit48723317673c7244eb76da8e3fa050a6
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit48723317673c7244eb76da8e3fa050a6::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit48723317673c7244eb76da8e3fa050a6::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit48723317673c7244eb76da8e3fa050a6::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit566b8b46cc180b031a9d0fe8e052b303::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit566b8b46cc180b031a9d0fe8e052b303::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit566b8b46cc180b031a9d0fe8e052b303::$classMap;
 
         }, null, ClassLoader::class);
     }
