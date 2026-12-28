@@ -17,15 +17,15 @@ use OpenReceive\Magento\Vendor\Psr\Http\Message\ResponseInterface;
  */
 class HandshakeException extends Exception implements ConnectionLevelInterface
 {
-    private ResponseInterface $response;
+    private ResponseInterface|null $response;
 
-    public function __construct(string $message, ResponseInterface $response)
+    public function __construct(string $message, ResponseInterface|null $response = null)
     {
         parent::__construct($message);
         $this->response = $response;
     }
 
-    public function getResponse(): ResponseInterface
+    public function getResponse(): ResponseInterface|null
     {
         return $this->response;
     }

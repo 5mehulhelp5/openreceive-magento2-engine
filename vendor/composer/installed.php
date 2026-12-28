@@ -6,7 +6,7 @@
     'name' => 'openreceive/magento2-module',
     'pretty_version' => 'dev-master',
     'version' => 'dev-master',
-    'reference' => 'd743eb3826f26924a231c35610997d1118bfd049',
+    'reference' => '38451d847f28f8a6ac83feae4b9719104f9d2ee7',
     'type' => 'magento2-module',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
@@ -126,9 +126,9 @@
     ),
     'openreceive/openreceive' => 
     array (
-      'pretty_version' => '0.6.16',
-      'version' => '0.6.16.0',
-      'reference' => '6e0e54ec53f985c98ad066f5d5c203d2dec891ed',
+      'pretty_version' => '0.6.17',
+      'version' => '0.6.17.0',
+      'reference' => '0d6b2807f957d1d65654770908524d3f7f7c3ca2',
       'type' => 'library',
       'install_path' => __DIR__ . '/../openreceive/openreceive',
       'aliases' => 
@@ -246,9 +246,9 @@
     ),
     'phrity/websocket' => 
     array (
-      'pretty_version' => '3.8.1',
-      'version' => '3.8.1.0',
-      'reference' => '674caab6f35bfc476a75ec0748adca3fd6a2282a',
+      'pretty_version' => '3.8.3',
+      'version' => '3.8.3.0',
+      'reference' => 'b222c6cdf1f747df1e223ca8a0730dfd8310d5e7',
       'type' => 'library',
       'install_path' => __DIR__ . '/../phrity/websocket',
       'aliases' => 
